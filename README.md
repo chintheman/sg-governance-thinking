@@ -12,6 +12,8 @@ A **spiral practice system** for internalising the cognitive frameworks that sha
 
 **This is not a course.** It's a practice habit — 15 minutes a day, applied to real decisions, repeated until the frameworks become automatic.
 
+> **2026-07-08: Major enrichment completed.** ~17,900 words of verified research material now backs this framework. All quotes cross-checked against ≥2 independent sources. A full 4-week guided lesson plan with daily calendar blocks is available in `SG-GOVERNANCE-LESSON-PLAN.md`. Verification appendix and 7 sourced teaching documents in `sources/`.
+
 ## The 7 Frameworks
 
 | # | Framework | Creator | One-Liner | Use When |
